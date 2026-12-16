@@ -63,5 +63,5 @@
   <!-- Hach: SBOM layer -->
   <!-- meta cycloneDX layer (CycloneDX compliant SBOMs), https://layers.openembedded.org/layerindex/branch/master/layer/meta-cyclonedx -->
   <remote name="cyclone"  fetch="https://github.com/HachCompany-Common"/>
-  <project remote="cyclone" revision="f5db996b25ea8c15026e40b820c6eec56a00a883" name="meta-cyclonedx" path="sources/meta-cyclonedx" upstream="wrynose"></project>
+  <project remote="cyclone" revision="fe9db6742c1f9ebb3da496fbe25f0caba4efd906" name="meta-cyclonedx" path="sources/meta-cyclonedx" upstream="wrynose-hach"></project>
 </manifest>
